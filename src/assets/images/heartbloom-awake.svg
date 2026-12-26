@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <radialGradient id="ha-halo" cx="50%" cy="48%" r="53%">
+      <stop stop-color="#fff0b5" stop-opacity=".72"/>
+      <stop offset=".34" stop-color="#ffc96f" stop-opacity=".31"/>
+      <stop offset=".68" stop-color="#7de0c4" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#7de0c4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ha-outer" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff5e8"/>
+      <stop offset=".25" stop-color="#d8c3ff"/>
+      <stop offset=".62" stop-color="#ee96b4"/>
+      <stop offset="1" stop-color="#9b5c91"/>
+    </linearGradient>
+    <linearGradient id="ha-inner" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffef0"/>
+      <stop offset=".32" stop-color="#ffe7a0"/>
+      <stop offset=".68" stop-color="#ffc163"/>
+      <stop offset="1" stop-color="#eb8760"/>
+    </linearGradient>
+    <linearGradient id="ha-front" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffdf0"/>
+      <stop offset=".33" stop-color="#ffe291"/>
+      <stop offset=".7" stop-color="#ffb259"/>
+      <stop offset="1" stop-color="#f0875c"/>
+    </linearGradient>
+    <radialGradient id="ha-core" cx="38%" cy="30%" r="74%">
+      <stop stop-color="#fffef3"/>
+      <stop offset=".28" stop-color="#ffecaa"/>
+      <stop offset=".62" stop-color="#ffc76e"/>
+      <stop offset="1" stop-color="#ef8f5e"/>
+    </radialGradient>
+    <linearGradient id="ha-leaf" x1="30" y1="135" x2="94" y2="157" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8fe3b3"/>
+      <stop offset=".45" stop-color="#329e83"/>
+      <stop offset="1" stop-color="#0d5c60"/>
+    </linearGradient>
+    <filter id="ha-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="ha-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <path id="ha-petal" d="M0 0C-22-26-30-57 0-88 30-57 22-26 0 0Z"/>
+  </defs>
+  <circle cx="96" cy="93" r="93" fill="url(#ha-halo)"/>
+  <g fill="none" stroke="#ffe9a8" stroke-linecap="round" opacity=".34">
+    <path d="M96 89V12M96 89 38 22M96 89 154 22M96 89 9 64M96 89l-78 55M96 89l78 55M96 89l86-25M96 89 18 35M96 89l72 68" stroke-width="1.3" stroke-dasharray="3 8"/>
+  </g>
+  <g fill="#ffe8a3" opacity=".55" filter="url(#ha-soft)">
+    <circle cx="32" cy="38" r="2.5"/><circle cx="158" cy="42" r="2"/><circle cx="169" cy="101" r="1.8"/><circle cx="19" cy="116" r="2"/><circle cx="65" cy="13" r="1.4"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M96 167C92 152 99 135 97 119M96 168c-13 0-22 7-30 15M96 168c13 2 22 8 30 15M96 169c-3 6-2 11 2 16" stroke="#2e8174" stroke-width="3.5"/>
+    <path d="M96 168c-5 4-9 8-11 12M96 167c5 5 9 9 11 13" stroke="#9be1b9" stroke-opacity=".5" stroke-width="1.3"/>
+  </g>
+  <g stroke="#d4fbea" stroke-opacity=".44" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M93 146C73 128 44 128 25 144c21 15 50 15 68 4Z" fill="url(#ha-leaf)"/>
+    <path d="M99 146c20-18 49-18 68-2-21 15-50 15-68 4Z" fill="url(#ha-leaf)"/>
+    <path d="M94 139c17-25 42-35 68-31-12 27-36 40-68 36Z" fill="#3aa78a" opacity=".56"/>
+    <path d="M98 139c-17-25-42-35-68-31 12 27 36 40 68 36Z" fill="#2d997e" opacity=".53"/>
+  </g>
+  <g fill="none" stroke="#d5ffe6" stroke-opacity=".38" stroke-width="1.2" stroke-linecap="round">
+    <path d="M87 149c-19-11-40-13-56-7M85 145l5 7M106 145l-5 8M109 149c19-11 39-13 53-7M91 125c8-14 27-21 52-20M102 125c-9-13-28-20-52-19"/>
+  </g>
+  <g transform="translate(96 96)" stroke="#fff3cc" stroke-opacity=".55" stroke-width="1.2" stroke-linejoin="round">
+    <use href="#ha-petal" fill="url(#ha-outer)" transform="rotate(-128) scale(.96)"/>
+    <use href="#ha-petal" fill="url(#ha-outer)" transform="rotate(128) scale(.96)"/>
+    <use href="#ha-petal" fill="url(#ha-outer)" transform="rotate(-86) scale(.98)"/>
+    <use href="#ha-petal" fill="url(#ha-outer)" transform="rotate(86) scale(.98)"/>
+    <use href="#ha-petal" fill="url(#ha-outer)" transform="rotate(-43) scale(.98)"/>
+    <use href="#ha-petal" fill="url(#ha-outer)" transform="rotate(43) scale(.98)"/>
+    <use href="#ha-petal" fill="url(#ha-outer)"/>
+  </g>
+  <g transform="translate(96 99)" stroke="#fff8da" stroke-opacity=".65" stroke-width="1.1" stroke-linejoin="round">
+    <use href="#ha-petal" fill="url(#ha-inner)" transform="rotate(-66) scale(.7)"/>
+    <use href="#ha-petal" fill="url(#ha-inner)" transform="rotate(66) scale(.7)"/>
+    <use href="#ha-petal" fill="url(#ha-inner)" transform="rotate(-35) scale(.73)"/>
+    <use href="#ha-petal" fill="url(#ha-inner)" transform="rotate(35) scale(.73)"/>
+    <use href="#ha-petal" fill="url(#ha-front)" transform="scale(.67)"/>
+  </g>
+  <g fill="none" stroke="#fffde8" stroke-opacity=".52" stroke-width="1.1" stroke-linecap="round">
+    <path d="M96 92V37M96 92 54 47M96 92l42-45M96 92 35 77M96 92l61-15M96 92 67 60M96 92l-29 15M96 92l29-32"/>
+    <path d="M96 96 63 68M96 96l33-28" stroke-opacity=".38"/>
+  </g>
+  <g fill="#fff8d5" opacity=".7">
+    <ellipse cx="82" cy="60" rx="2.8" ry="7" transform="rotate(-26 82 60)"/>
+    <ellipse cx="112" cy="55" rx="2.4" ry="6.5" transform="rotate(23 112 55)"/>
+    <ellipse cx="129" cy="82" rx="2.3" ry="5.8" transform="rotate(52 129 82)"/>
+    <ellipse cx="58" cy="82" rx="2.5" ry="6.2" transform="rotate(-52 58 82)"/>
+  </g>
+  <circle cx="96" cy="91" r="35" fill="#fff0a5" opacity=".25" filter="url(#ha-glow)"/>
+  <circle cx="96" cy="91" r="20" fill="url(#ha-core)" stroke="#fff9d9" stroke-width="1.7"/>
+  <circle cx="96" cy="91" r="15.4" fill="none" stroke="#fffbe8" stroke-opacity=".4" stroke-width="1.1" stroke-dasharray="2 4"/>
+  <ellipse cx="88.5" cy="83.5" rx="7.8" ry="4.5" fill="#fff" opacity=".5" transform="rotate(-32 88.5 83.5)"/>
+  <g filter="url(#ha-glow)">
+    <circle cx="96" cy="82.5" r="3.8" fill="#b7ffee" stroke="#fff8d0" stroke-width="1.1"/>
+    <circle cx="86" cy="99.5" r="3.8" fill="#fff4b3" stroke="#fffbe5" stroke-width="1.1"/>
+    <circle cx="106" cy="99.5" r="3.8" fill="#aef4ff" stroke="#fff8d0" stroke-width="1.1"/>
+  </g>
+  <g fill="#fffbe2">
+    <circle cx="101" cy="87" r="1"/><circle cx="91" cy="96" r=".9"/><circle cx="101" cy="102" r=".9"/>
+  </g>
+  <g fill="#fff6cb">
+    <path d="M33 31c.4 4.4 2.3 6.3 6.7 6.8-4.4.5-6.3 2.4-6.7 6.8-.5-4.4-2.4-6.3-6.8-6.8 4.4-.5 6.3-2.4 6.8-6.8ZM157 34c.4 4.4 2.3 6.3 6.7 6.8-4.4.5-6.3 2.4-6.7 6.8-.5-4.4-2.4-6.3-6.8-6.8 4.4-.5 6.3-2.4 6.8-6.8ZM164 111c.3 3.5 1.9 5.1 5.4 5.5-3.5.4-5.1 2-5.4 5.5-.4-3.5-2-5.1-5.5-5.5 3.5-.4 5.1-2 5.5-5.5ZM27 131c.3 3.5 1.9 5.1 5.4 5.5-3.5.4-5.1 2-5.4 5.5-.4-3.5-2-5.1-5.5-5.5 3.5-.4 5.1-2 5.5-5.5Z"/>
+  </g>
+  <g fill="#ffe9a2" opacity=".84">
+    <circle cx="60" cy="24" r="1.7"/><circle cx="139" cy="20" r="1.3"/><circle cx="178" cy="78" r="1.4"/><circle cx="13" cy="91" r="1.5"/><circle cx="43" cy="166" r="1.3"/><circle cx="151" cy="157" r="1.5"/><circle cx="23" cy="54" r="1"/><circle cx="165" cy="144" r="1.1"/>
+  </g>
+</svg>

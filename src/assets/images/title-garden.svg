@@ -1,0 +1,456 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 820">
+  <defs>
+    <radialGradient id="tg-aura" cx="50%" cy="48%" r="54%">
+      <stop stop-color="#ffd68b" stop-opacity=".23"/>
+      <stop offset=".42" stop-color="#58cbb7" stop-opacity=".13"/>
+      <stop offset=".78" stop-color="#5e72d0" stop-opacity=".045"/>
+      <stop offset="1" stop-color="#5e72d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tg-moon" x1="572" y1="62" x2="644" y2="169" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff8d8"/>
+      <stop offset=".52" stop-color="#ffe4a0"/>
+      <stop offset="1" stop-color="#e7ad63"/>
+    </linearGradient>
+    <radialGradient id="tg-moon-glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#ffe3a0" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tg-grass" cx="45%" cy="24%" r="72%">
+      <stop stop-color="#66c59d"/>
+      <stop offset=".28" stop-color="#2f9075"/>
+      <stop offset=".68" stop-color="#165449"/>
+      <stop offset="1" stop-color="#0b3238"/>
+    </radialGradient>
+    <linearGradient id="tg-rock" x1="122" y1="470" x2="579" y2="758" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24515a"/>
+      <stop offset=".4" stop-color="#163c4b"/>
+      <stop offset=".76" stop-color="#0b2639"/>
+      <stop offset="1" stop-color="#061725"/>
+    </linearGradient>
+    <linearGradient id="tg-rock-light" x1="154" y1="482" x2="340" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4a8885" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#286067" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#123244" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tg-root" x1="0" y1="490" x2="0" y2="785" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3a8a73"/>
+      <stop offset=".42" stop-color="#1b5c54"/>
+      <stop offset="1" stop-color="#092f38"/>
+    </linearGradient>
+    <radialGradient id="tg-glass" cx="50%" cy="49%" r="56%">
+      <stop stop-color="#ffe5a0" stop-opacity=".67"/>
+      <stop offset=".28" stop-color="#f1bd68" stop-opacity=".28"/>
+      <stop offset=".58" stop-color="#499e91" stop-opacity=".19"/>
+      <stop offset=".84" stop-color="#18566a" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#0b2e40" stop-opacity=".54"/>
+    </radialGradient>
+    <linearGradient id="tg-gold" x1="156" y1="128" x2="586" y2="462" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff1c5"/>
+      <stop offset=".3" stop-color="#e8c882"/>
+      <stop offset=".61" stop-color="#a9824d"/>
+      <stop offset="1" stop-color="#6d553b"/>
+    </linearGradient>
+    <linearGradient id="tg-gold-bright" x1="230" y1="70" x2="530" y2="422" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff7dd"/>
+      <stop offset=".4" stop-color="#ffd990"/>
+      <stop offset="1" stop-color="#cf9e5c"/>
+    </linearGradient>
+    <linearGradient id="tg-wing" x1="110" y1="320" x2="196" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe2a0" stop-opacity=".51"/>
+      <stop offset=".37" stop-color="#5dbda9" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#123a4d" stop-opacity=".58"/>
+    </linearGradient>
+    <linearGradient id="tg-door" x1="350" y1="395" x2="420" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffce76"/>
+      <stop offset=".43" stop-color="#ffe6a5"/>
+      <stop offset="1" stop-color="#fff9dc"/>
+    </linearGradient>
+    <linearGradient id="tg-terrace" x1="178" y1="385" x2="592" y2="454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#496d70"/>
+      <stop offset=".5" stop-color="#244952"/>
+      <stop offset="1" stop-color="#102f3c"/>
+    </linearGradient>
+    <linearGradient id="tg-path" x1="430" y1="518" x2="370" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c5a36b"/>
+      <stop offset=".55" stop-color="#f1d293"/>
+      <stop offset="1" stop-color="#ffe5a2"/>
+    </linearGradient>
+    <radialGradient id="tg-lantern" cx="45%" cy="38%" r="66%">
+      <stop stop-color="#fffce0"/>
+      <stop offset=".35" stop-color="#ffe07f"/>
+      <stop offset="1" stop-color="#e18a3e"/>
+    </radialGradient>
+    <radialGradient id="tg-lamp-glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#fff5c2" stop-opacity=".8"/>
+      <stop offset=".32" stop-color="#ffd069" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#ffc04e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tg-tree-glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#ffcf85" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#ffca7d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tg-water" x1="0" y1="490" x2="0" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#96f7df" stop-opacity=".56"/>
+      <stop offset=".4" stop-color="#5dd2c4" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#5dd2c4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tg-leaf" x1="-35" y1="0" x2="35" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9de7ab"/>
+      <stop offset=".36" stop-color="#48ad87"/>
+      <stop offset="1" stop-color="#155a59"/>
+    </linearGradient>
+    <linearGradient id="tg-leaf-dark" x1="-35" y1="0" x2="35" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4ba98a"/>
+      <stop offset="1" stop-color="#0d3f4b"/>
+    </linearGradient>
+    <filter id="tg-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="tg-glow-wide" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="tg-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="tg-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="tg-dome-clip">
+      <path d="M174 396C177 275 258 158 384 140 510 158 591 275 594 396Z"/>
+    </clipPath>
+    <clipPath id="tg-wing-left-clip">
+      <path d="M103 395C112 347 144 322 181 323L204 396Z"/>
+    </clipPath>
+    <clipPath id="tg-wing-right-clip">
+      <path d="M665 395C656 347 624 322 587 323L564 396Z"/>
+    </clipPath>
+    <mask id="tg-moon-cut">
+      <rect width="760" height="820" fill="#fff"/>
+      <circle cx="632" cy="91" r="47" fill="#000"/>
+    </mask>
+    <g id="tg-star">
+      <path d="M0-10C1.6-3.2 3.2-1.6 10 0 3.2 1.6 1.6 3.2 0 10-1.6 3.2-3.2 1.6-10 0-3.2-1.6-1.6-3.2 0-10Z" fill="#fff1c6"/>
+    </g>
+    <g id="tg-leaf-shape">
+      <path d="M0 0C-27-25-31-61 0-94 31-61 27-25 0 0Z" fill="url(#tg-leaf)" stroke="#c2f5ca" stroke-opacity=".26" stroke-width="1.2"/>
+      <path d="M0-6V-84M0-34l-15-15M0-48l16-16M0-62l-12-11M0-25l13-12" fill="none" stroke="#d4f7c8" stroke-opacity=".32" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <g id="tg-leaf-shape-dark">
+      <path d="M0 0C-30-27-35-64 0-98 35-64 30-27 0 0Z" fill="url(#tg-leaf-dark)" stroke="#91d6be" stroke-opacity=".2" stroke-width="1.1"/>
+      <path d="M0-7V-86M0-33l-16-16M0-48l17-17M0-64l-11-11" fill="none" stroke="#b4edcf" stroke-opacity=".28" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <g id="tg-lantern">
+      <circle r="22" fill="url(#tg-lamp-glow)"/>
+      <path d="M-5-8h10" stroke="#dca95f" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M-4-6h8l4 8-3 10h-10L-8 2l4-8Z" fill="url(#tg-lantern)" stroke="#fff1b8" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M0-4C3 1 4 4 4 7 4 10 2 12 0 12-2 12-4 10-4 7-4 4-3 1 0-4Z" fill="#fffce2"/>
+    </g>
+    <g id="tg-flower">
+      <circle r="10" fill="url(#tg-lamp-glow)"/>
+      <g fill="#ffd6db" opacity=".92">
+        <ellipse cy="-6" rx="3" ry="6"/>
+        <ellipse cy="-6" rx="3" ry="6" transform="rotate(60)"/>
+        <ellipse cy="-6" rx="3" ry="6" transform="rotate(120)"/>
+        <ellipse cy="-6" rx="3" ry="6" transform="rotate(180)"/>
+        <ellipse cy="-6" rx="3" ry="6" transform="rotate(240)"/>
+        <ellipse cy="-6" rx="3" ry="6" transform="rotate(300)"/>
+      </g>
+      <circle r="2.8" fill="#ffe48c"/>
+    </g>
+  </defs>
+
+  <circle cx="384" cy="392" r="372" fill="url(#tg-aura)"/>
+  <g fill="#fff0c2">
+    <circle cx="58" cy="122" r="1.6" opacity=".65"/><circle cx="118" cy="62" r="1.1" opacity=".55"/><circle cx="159" cy="190" r="1.4" opacity=".5"/><circle cx="91" cy="252" r="1" opacity=".5"/><circle cx="220" cy="84" r="1.2" opacity=".55"/><circle cx="288" cy="48" r="1.7" opacity=".65"/><circle cx="336" cy="102" r="1" opacity=".45"/><circle cx="446" cy="52" r="1.2" opacity=".55"/><circle cx="500" cy="110" r="1.5" opacity=".6"/><circle cx="541" cy="68" r="1" opacity=".45"/><circle cx="705" cy="132" r="1.6" opacity=".58"/><circle cx="685" cy="227" r="1.1" opacity=".48"/><circle cx="712" cy="200" r="1" opacity=".42"/><circle cx="48" cy="344" r="1.2" opacity=".45"/><circle cx="706" cy="325" r="1.3" opacity=".44"/>
+    <g opacity=".75">
+      <use href="#tg-star" transform="translate(127 168) scale(.62)"/>
+      <use href="#tg-star" transform="translate(242 122) scale(.45)"/>
+      <use href="#tg-star" transform="translate(503 174) scale(.5)"/>
+      <use href="#tg-star" transform="translate(675 156) scale(.7)"/>
+      <use href="#tg-star" transform="translate(83 300) scale(.42)"/>
+      <use href="#tg-star" transform="translate(705 280) scale(.46)"/>
+      <use href="#tg-star" transform="translate(306 73) scale(.36)"/>
+    </g>
+  </g>
+  <g fill="#9df3dc" opacity=".52">
+    <circle cx="107" cy="94" r="1.1"/><circle cx="376" cy="90" r="1"/><circle cx="577" cy="194" r="1.1"/><circle cx="633" cy="311" r="1.1"/><circle cx="43" cy="205" r="1"/><circle cx="724" cy="68" r="1"/>
+  </g>
+
+  <g>
+    <circle cx="609" cy="118" r="76" fill="url(#tg-moon-glow)"/>
+    <circle cx="608" cy="118" r="54" fill="url(#tg-moon)" mask="url(#tg-moon-cut)" filter="url(#tg-glow)"/>
+    <g fill="#fff6d0" opacity=".8">
+      <circle cx="720" cy="30" r="1.6"/><circle cx="650" cy="36" r="1"/><circle cx="742" cy="174" r="1.2"/>
+    </g>
+  </g>
+
+  <g opacity=".7">
+    <circle cx="95" cy="329" r="42" fill="url(#tg-tree-glow)"/>
+    <path d="M64 339C72 325 91 315 112 319c12 2 19 9 22 18-17 12-46 14-70 2Z" fill="#16444d"/>
+    <path d="M67 335c15-8 37-10 62-4" fill="none" stroke="#6cc7a1" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+    <path d="M83 334C78 367 77 385 67 410 84 388 90 366 91 336Z" fill="#184f54"/>
+    <path d="M100 332c5 22 7 41 19 66-18-22-25-44-24-67Z" fill="#133f4a"/>
+    <path d="M95 328c0-18 3-35 11-48" fill="none" stroke="#4a8877" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(95 328) rotate(180) scale(.34)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(82 335) rotate(228) scale(.28)"><use href="#tg-leaf-shape"/></g>
+    <circle cx="95" cy="282" r="3" fill="#ffe09a" filter="url(#tg-glow)"/>
+  </g>
+  <g opacity=".72">
+    <circle cx="671" cy="363" r="49" fill="url(#tg-tree-glow)"/>
+    <path d="M629 370c12-17 35-22 55-19 15 2 25 10 30 21-22 10-55 12-85-2Z" fill="#15454d"/>
+    <path d="M632 369c21-12 50-15 78-3" fill="none" stroke="#6cc7a1" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+    <path d="M654 373c-6 28-8 49-20 78 17-24 25-50 29-77Z" fill="#16464f"/>
+    <path d="M675 374c4 20 11 37 23 54-18-16-27-33-31-56Z" fill="#133c48"/>
+    <path d="M662 361c2-23 6-36 15-50" fill="none" stroke="#4a8877" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(662 360) rotate(188) scale(.31)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(673 362) rotate(135) scale(.25)"><use href="#tg-leaf-shape"/></g>
+    <use href="#tg-lantern" transform="translate(689 361) scale(.45)"/>
+  </g>
+
+  <g>
+    <path d="M89 458C153 492 258 510 416 511 535 510 635 490 681 455 649 523 611 564 564 615 522 663 476 706 415 768 364 722 294 684 245 632 193 580 130 512 89 458Z" fill="url(#tg-rock)"/>
+    <path d="M90 459C159 494 251 510 343 514 299 559 286 603 305 655 262 625 217 580 173 544 138 515 112 488 90 459Z" fill="url(#tg-rock-light)"/>
+    <path d="M681 455C635 490 535 510 416 511 505 517 579 543 616 560 590 592 548 601 506 629 557 628 559 670 516 706 480 737 447 752 415 768 476 706 522 663 564 615 611 564 649 523 681 455Z" fill="#061826" opacity=".57"/>
+    <g fill="none" stroke="#77c6bf" stroke-opacity=".14" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M128 495 211 523 246 568 201 582 147 548ZM211 523l88 5 24 39-79 16M323 580l56-16 23 36-53 24M298 665l69-15 26 24-52 35M501 565l68-19 33-27 25 11-28 44-64 23M475 653l42-44 34 22-25 47M416 712l24-51 41-30"/>
+      <path d="M246 568l37 17M393 628l-46 34M516 629l27 37M421 536l17 34"/>
+    </g>
+    <g fill="none" stroke-linecap="round" filter="url(#tg-glow)">
+      <path d="M208 582c25 4 42 18 55 37 7 10 17 13 29 11M475 663c24-14 37-31 46-53M395 653c-15-10-22-22-25-38" stroke="#82e5cf" stroke-opacity=".55" stroke-width="1.8"/>
+    </g>
+    <g fill="#94ebd3" opacity=".45">
+      <circle cx="209" cy="582" r="2"/><circle cx="291" cy="630" r="1.4"/><circle cx="474" cy="664" r="1.6"/><circle cx="521" cy="612" r="1.3"/><circle cx="370" cy="615" r="1.3"/>
+    </g>
+    <g fill="#071a25" opacity=".48">
+      <path d="M249 555c31 11 55 28 73 51-26-12-51-22-79-26Z"/>
+      <path d="M549 553c-33 10-58 24-79 44 27-7 54-16 83-24Z"/>
+      <path d="M350 663c20 11 37 24 51 40-21-8-41-17-61-21Z"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M84 453C110 414 185 390 259 400 329 379 462 383 541 407 608 397 659 422 682 454 638 484 542 507 416 511 275 508 148 488 84 453Z" fill="url(#tg-grass)"/>
+    <path d="M95 448c57-30 126-43 185-41 76-20 185-18 254 5 58-8 108 7 139 31" fill="none" stroke="#b6f1b3" stroke-opacity=".3" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M111 467c68 28 166 41 266 43M626 447c-34 25-94 42-169 50" fill="none" stroke="#082f37" stroke-opacity=".36" stroke-width="12" stroke-linecap="round" filter="url(#tg-soft)"/>
+    <g opacity=".67">
+      <ellipse cx="201" cy="443" rx="61" ry="22" fill="#83d8a5" opacity=".2" transform="rotate(-6 201 443)"/>
+      <ellipse cx="573" cy="448" rx="62" ry="22" fill="#83d8a5" opacity=".17" transform="rotate(9 573 448)"/>
+      <ellipse cx="321" cy="481" rx="66" ry="19" fill="#062f39" opacity=".29" transform="rotate(4 321 481)"/>
+    </g>
+    <g fill="#b6efb0" opacity=".38">
+      <circle cx="139" cy="458" r="1.2"/><circle cx="178" cy="426" r="1"/><circle cx="225" cy="419" r="1.1"/><circle cx="272" cy="430" r=".9"/><circle cx="529" cy="421" r="1"/><circle cx="603" cy="433" r="1.1"/><circle cx="640" cy="452" r=".9"/><circle cx="492" cy="493" r="1"/><circle cx="316" cy="500" r=".9"/>
+    </g>
+  </g>
+
+  <ellipse cx="384" cy="422" rx="220" ry="49" fill="#061a26" opacity=".45" filter="url(#tg-soft)"/>
+  <g>
+    <path d="M103 395C112 347 144 322 181 323L204 396Z" fill="url(#tg-wing)" stroke="url(#tg-gold)" stroke-width="2.3"/>
+    <g clip-path="url(#tg-wing-left-clip)" fill="none" stroke="#f5d99c" stroke-opacity=".5" stroke-width="1.4">
+      <path d="M181 323 133 395M181 323 158 396M181 323 186 396M123 368c39-8 73-12 111-11M114 381c50-12 97-18 147-18" stroke-width="1.2"/>
+    </g>
+    <path d="M103 395C112 347 144 322 181 323L204 396" fill="none" stroke="url(#tg-gold-bright)" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M665 395C656 347 624 322 587 323L564 396Z" fill="url(#tg-wing)" stroke="url(#tg-gold)" stroke-width="2.3"/>
+    <g clip-path="url(#tg-wing-right-clip)" fill="none" stroke="#f5d99c" stroke-opacity=".5" stroke-width="1.4">
+      <path d="M587 323 635 395M587 323 610 396M587 323 582 396M645 368c-39-8-73-12-111-11M654 381c-50-12-97-18-147-18" stroke-width="1.2"/>
+    </g>
+    <path d="M665 395C656 347 624 322 587 323L564 396" fill="none" stroke="url(#tg-gold-bright)" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M158 395V416M610 395V416" stroke="#c9a56d" stroke-width="2" opacity=".62"/>
+    <path d="M150 417c4-7 12-12 23-12M610 417c-4-7-12-12-23-12" fill="none" stroke="#79b8a5" stroke-opacity=".42" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <ellipse cx="384" cy="404" rx="222" ry="48" fill="#0d2228" opacity=".62"/>
+    <ellipse cx="384" cy="396" rx="219" ry="45" fill="url(#tg-terrace)" stroke="#c3c39a" stroke-opacity=".36" stroke-width="1.7"/>
+    <path d="M166 399C230 424 313 435 384 436 461 435 542 423 604 397L611 420C547 447 469 460 384 461 299 460 217 447 157 421Z" fill="#173a45"/>
+    <path d="M164 395C228 421 312 432 384 433 461 432 544 419 605 391" fill="none" stroke="#a5cdbd" stroke-opacity=".3" stroke-width="1.4"/>
+    <g fill="none" stroke="#8fc0b4" stroke-opacity=".14" stroke-width="1.2">
+      <path d="M179 404C228 426 294 438 353 442M415 443c73-2 140-17 188-45M207 409l6 25M253 422l5 24M302 430l3 23M466 433l-2 24M522 425l-4 24M566 413l-7 23"/>
+    </g>
+  </g>
+
+  <g>
+    <circle cx="384" cy="282" r="141" fill="#ffcf7a" opacity=".2" filter="url(#tg-blur)"/>
+    <path d="M174 396C177 275 258 158 384 140 510 158 591 275 594 396Z" fill="url(#tg-glass)" stroke="url(#tg-gold)" stroke-width="3.2" stroke-linejoin="round"/>
+    <g clip-path="url(#tg-dome-clip)">
+      <path d="M174 396C209 297 294 204 384 140 348 241 351 331 365 396Z" fill="#9ff2d4" opacity=".075"/>
+      <path d="M384 140C430 224 474 317 474 396h-55c0-84-14-174-35-256Z" fill="#ffcf80" opacity=".095"/>
+      <path d="M508 221C549 274 573 330 584 396H494c-19-64-16-125-16-190Z" fill="#ffd093" opacity=".068"/>
+      <path d="M222 254C200 302 186 350 183 396H276c8-50 28-96 53-140-40-26-71-24-107-2Z" fill="#8ee9d2" opacity=".075"/>
+      <g fill="none" stroke="#fff3c8" stroke-opacity=".13" stroke-width="11">
+        <path d="M274 374 331 212M526 377 441 208M212 305l84-54M534 287l-62-37"/>
+      </g>
+      <g opacity=".41" filter="url(#tg-soft)">
+        <ellipse cx="384" cy="286" rx="77" ry="94" fill="#ffe9a1"/>
+        <ellipse cx="384" cy="306" rx="39" ry="61" fill="#fff8d1"/>
+      </g>
+      <g opacity=".17" filter="url(#tg-soft)">
+        <circle cx="269" cy="342" r="36" fill="#ffe3a2"/>
+        <circle cx="502" cy="343" r="34" fill="#ffe3a2"/>
+      </g>
+      <g fill="none" stroke="#fff7d7" stroke-opacity=".11" stroke-linecap="round">
+        <path d="M246 374C264 322 298 268 333 235M292 366c12-54 34-101 58-136M430 260c18 37 32 77 38 124" stroke-width="1.4"/>
+      </g>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#183c47" stroke-opacity=".64" stroke-width="6.5">
+        <path d="M384 397V140M333 396C335 300 352 200 384 140M435 396C433 300 416 200 384 140M279 396C291 294 326 192 384 140M489 396C477 294 442 192 384 140M229 396C252 288 307 187 384 140M539 396C516 288 461 187 384 140"/>
+        <path d="M249 264Q384 295 519 264M288 214Q384 236 480 214M231 309Q384 347 537 309M190 358Q384 397 578 358"/>
+      </g>
+      <g stroke="url(#tg-gold-bright)" stroke-width="2.5">
+        <path d="M384 396V140M333 396C335 300 352 200 384 140M435 396C433 300 416 200 384 140M279 396C291 294 326 192 384 140M489 396C477 294 442 192 384 140M229 396C252 288 307 187 384 140M539 396C516 288 461 187 384 140"/>
+      </g>
+      <g stroke="#e8cc8d" stroke-opacity=".66" stroke-width="2.1">
+        <path d="M249 264Q384 295 519 264M288 214Q384 236 480 214M231 309Q384 347 537 309M190 358Q384 397 578 358"/>
+      </g>
+    </g>
+    <path d="M174 396C177 275 258 158 384 140 510 158 591 275 594 396" fill="none" stroke="url(#tg-gold-bright)" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M189 394C195 280 270 172 384 151" fill="none" stroke="#fff6d2" stroke-opacity=".3" stroke-width="1.2" stroke-linecap="round"/>
+    <g fill="#f2d699">
+      <circle cx="333" cy="396" r="4"/><circle cx="435" cy="396" r="4"/><circle cx="279" cy="396" r="4"/><circle cx="489" cy="396" r="4"/><circle cx="229" cy="396" r="3.5"/><circle cx="539" cy="396" r="3.5"/><circle cx="384" cy="393" r="4"/>
+      <circle cx="249" cy="264" r="3"/><circle cx="519" cy="264" r="3"/><circle cx="288" cy="214" r="2.8"/><circle cx="480" cy="214" r="2.8"/><circle cx="231" cy="309" r="2.8"/><circle cx="537" cy="309" r="2.8"/><circle cx="190" cy="358" r="3"/><circle cx="578" cy="358" r="3"/>
+    </g>
+    <g>
+      <path d="M384 140V84" fill="none" stroke="url(#tg-gold-bright)" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="384" cy="76" r="18" fill="none" stroke="#f3d493" stroke-opacity=".7" stroke-width="2"/>
+      <circle cx="384" cy="76" r="13" fill="#ffda85" opacity=".19" filter="url(#tg-glow)"/>
+      <path d="M384 58c3.5 9.1 5.9 11.5 15 15-9.1 3.5-11.5 5.9-15 15-3.5-9.1-5.9-11.5-15-15 9.1-3.5 11.5-5.9 15-15Z" fill="#fff3c3" filter="url(#tg-glow)"/>
+      <circle cx="384" cy="73" r="3.2" fill="#fffce5"/>
+      <path d="M351 139c9-11 21-18 33-22 12 4 24 11 33 22" fill="none" stroke="#e4c17e" stroke-width="2.6" stroke-linecap="round"/>
+      <g fill="#ffe19a"><circle cx="366" cy="119" r="1.7"/><circle cx="402" cy="119" r="1.7"/><circle cx="384" cy="44" r="1.4"/></g>
+    </g>
+    <g>
+      <use href="#tg-lantern" transform="translate(231 349) scale(.64)"/>
+      <use href="#tg-lantern" transform="translate(279 382) scale(.52)"/>
+      <use href="#tg-lantern" transform="translate(537 349) scale(.64)"/>
+      <use href="#tg-lantern" transform="translate(489 382) scale(.52)"/>
+      <use href="#tg-lantern" transform="translate(384 306) scale(.75)"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M350 397V342C350 305 418 305 418 342V397Z" fill="url(#tg-door)" stroke="#e8c984" stroke-width="2.6"/>
+    <path d="M361 397V345C361 319 407 319 407 345V397Z" fill="none" stroke="#9d6d43" stroke-opacity=".44" stroke-width="1.6"/>
+    <path d="M377 397V348C377 335 391 335 391 348V397Z" fill="#fffbd9" opacity=".7"/>
+    <path d="M384 307v-8M371 311l-5-7M397 311l5-7" fill="none" stroke="#fff5c2" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+    <circle cx="384" cy="324" r="17" fill="#fff2ae" opacity=".42" filter="url(#tg-glow)"/>
+    <path d="M384 316c2 10 5 13 15 15-10 2-13 5-15 15-2-10-5-13-15-15 10-2 13-5 15-15Z" fill="#fffbe1"/>
+    <path d="M352 399h64l21 20H331l21-20Z" fill="#31535c" stroke="#b7c4a1" stroke-opacity=".42" stroke-width="1.3"/>
+    <path d="M337 410h90l10 11H326l11-11Z" fill="#23414c" stroke="#a9b698" stroke-opacity=".32" stroke-width="1.1"/>
+    <path d="M319 421h118l13 10H306l13-10Z" fill="#1b3743" stroke="#8da99a" stroke-opacity=".27" stroke-width="1"/>
+    <path d="M307 433c53 8 104 8 156 0" fill="none" stroke="#ffe5a5" stroke-opacity=".18" stroke-width="6" filter="url(#tg-soft)"/>
+  </g>
+
+  <g>
+    <path d="M447 515C436 492 428 477 417 466 406 456 404 443 392 434 381 426 375 418 370 402" fill="none" stroke="#856744" stroke-opacity=".58" stroke-width="31" stroke-linecap="round"/>
+    <path d="M447 515C436 492 428 477 417 466 406 456 404 443 392 434 381 426 375 418 370 402" fill="none" stroke="url(#tg-path)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M447 515C436 492 428 477 417 466 406 456 404 443 392 434 381 426 375 418 370 402" fill="none" stroke="#725b42" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M365 504c2-25 5-43 13-64" stroke="#dfd0a6" stroke-opacity=".7" stroke-width="3.2"/>
+      <path d="M354 500c3-27 8-48 17-69" stroke="#8bd0b6" stroke-opacity=".44" stroke-width="1.8"/>
+      <path d="M506 478c-1-20-3-37-8-54" stroke="#dfd0a6" stroke-opacity=".7" stroke-width="3.2"/>
+      <path d="M516 480c-2-22-5-40-11-59" stroke="#8bd0b6" stroke-opacity=".44" stroke-width="1.8"/>
+    </g>
+    <g>
+      <path d="M355 439h12v42h-12z" fill="#7d6444" stroke="#d4b27a" stroke-opacity=".45" stroke-width="1.2"/>
+      <path d="m361 437 24-4v8l-24 6Z" fill="#8f704a" stroke="#d4b27a" stroke-opacity=".45" stroke-width="1"/>
+      <use href="#tg-lantern" transform="translate(385 444) scale(.7)"/>
+      <path d="M510 425h11v35h-11z" fill="#7d6444" stroke="#d4b27a" stroke-opacity=".45" stroke-width="1.2"/>
+      <path d="m504 423 22 5v8l-22-5Z" fill="#8f704a" stroke="#d4b27a" stroke-opacity=".45" stroke-width="1"/>
+      <use href="#tg-lantern" transform="translate(501 428) scale(.7)"/>
+    </g>
+    <ellipse cx="365" cy="439" rx="46" ry="18" fill="url(#tg-lamp-glow)" opacity=".45" filter="url(#tg-blur)"/>
+    <ellipse cx="502" cy="426" rx="40" ry="17" fill="url(#tg-lamp-glow)" opacity=".42" filter="url(#tg-blur)"/>
+  </g>
+
+  <g>
+    <g transform="translate(161 448) rotate(-39) scale(1.02)"><use href="#tg-leaf-shape"/></g>
+    <g transform="translate(180 455) rotate(-72) scale(.82)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(143 455) rotate(-10) scale(.78)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(211 464) rotate(11) scale(.64)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(609 450) rotate(39) scale(1.04)"><use href="#tg-leaf-shape"/></g>
+    <g transform="translate(589 456) rotate(70) scale(.82)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(627 457) rotate(11) scale(.76)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(562 468) rotate(-10) scale(.6)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(285 485) rotate(-8) scale(.55)"><use href="#tg-leaf-shape-dark"/></g>
+    <g transform="translate(501 487) rotate(17) scale(.52)"><use href="#tg-leaf-shape-dark"/></g>
+    <g fill="none" stroke="#87d7af" stroke-opacity=".5" stroke-width="2.2" stroke-linecap="round">
+      <path d="M115 467c12-21 28-32 47-38M646 468c-12-22-29-33-48-37M249 481c-4-17-2-29 5-42M529 479c4-15 3-28-1-40"/>
+    </g>
+    <use href="#tg-flower" transform="translate(118 467) scale(.75)"/>
+    <use href="#tg-flower" transform="translate(646 468) scale(.7)"/>
+    <use href="#tg-flower" transform="translate(253 480) scale(.58)"/>
+    <use href="#tg-flower" transform="translate(527 481) scale(.56)"/>
+    <use href="#tg-flower" transform="translate(556 482) scale(.42)"/>
+    <use href="#tg-flower" transform="translate(241 487) scale(.38)"/>
+  </g>
+
+  <g opacity=".9">
+    <ellipse cx="431" cy="477" rx="23" ry="7" fill="#04131b" opacity=".42"/>
+    <path d="M426 477c-3-10 3-20 12-21 10 0 16 8 13 20-2 4-6 7-12 8-6 0-11-2-13-7Z" fill="#124e58" stroke="#7edac2" stroke-opacity=".35" stroke-width="1"/>
+    <circle cx="437" cy="462" r="8.4" fill="#f1d4a2"/>
+    <path d="M426 460c0-10 5-17 13-17 8 0 13 6 12 15-4-4-9-6-15-5-4 1-7 3-10 7Z" fill="#27767b" stroke="#89e3cd" stroke-opacity=".35" stroke-width=".8"/>
+    <path d="M431 462c1.7-1 3.3-1 4.7 0M439.5 462c1.5-1 3-1 4.4 0" fill="none" stroke="#264550" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M443 473c6 1 10 4 14 7" fill="none" stroke="#1d6069" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="459" cy="482" r="9" fill="url(#tg-lamp-glow)"/>
+    <path d="M457 477v2M456 480h6l2 5-2 5h-6l-2-5 2-5Z" fill="#ffe28c" stroke="#fff4c1" stroke-width=".7"/>
+    <circle cx="459" cy="485" r="1.7" fill="#fffce2"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M172 547C149 581 152 604 125 638 107 660 119 679 104 711" stroke="url(#tg-root)" stroke-width="8"/>
+    <path d="M173 547C156 567 151 592 158 609 168 631 142 652 132 672" stroke="#2b766a" stroke-width="3.4"/>
+    <path d="M589 543C617 571 602 608 627 637 647 660 639 692 655 718" stroke="url(#tg-root)" stroke-width="7"/>
+    <path d="M585 560C572 585 590 604 583 628 576 650 595 671 600 692" stroke="#2b766a" stroke-width="3.1"/>
+    <path d="M280 621C249 644 263 665 236 690 218 706 225 732 207 753" stroke="url(#tg-root)" stroke-width="5.5"/>
+    <path d="M480 641C504 660 500 688 526 709 544 724 550 753 571 773" stroke="url(#tg-root)" stroke-width="5.2"/>
+    <path d="M416 690C398 713 407 737 392 757 383 771 385 785 381 799" stroke="url(#tg-root)" stroke-width="4.2"/>
+    <path d="M341 683C324 704 329 721 308 737" stroke="#276a64" stroke-width="2.8"/>
+    <path d="M449 706C470 727 461 746 481 763" stroke="#276a64" stroke-width="2.7"/>
+  </g>
+  <g fill="#1f655e">
+    <path d="M158 606c-15-3-22-12-26-23 13 2 23 8 26 23ZM617 610c15-4 23-13 26-24-13 3-22 9-26 24ZM244 679c-13-3-21-11-25-21 12 2 21 8 25 21ZM507 686c15-4 23-12 27-23-13 2-23 9-27 23ZM319 719c-11-4-17-12-19-21 11 2 17 9 19 21ZM472 742c12-2 21-8 27-17-12 0-21 5-27 17ZM389 762c-9-3-14-10-16-18 9 2 14 8 16 18Z"/>
+  </g>
+  <g fill="none" stroke="#97ddc6" stroke-opacity=".23" stroke-width="1.1" stroke-linecap="round">
+    <path d="M144 613c-6-4-10-9-12-15M625 618c6-5 10-10 12-16M229 687c-6-4-9-9-10-14M523 696c7-5 12-11 14-17M308 728c-5-4-7-8-8-13M480 752c6-2 11-6 14-11"/>
+  </g>
+  <g>
+    <use href="#tg-lantern" transform="translate(131 664) scale(.9)"/>
+    <use href="#tg-lantern" transform="translate(628 642) scale(.86)"/>
+    <use href="#tg-lantern" transform="translate(229 700) scale(.58)"/>
+    <use href="#tg-lantern" transform="translate(540 730) scale(.62)"/>
+  </g>
+
+  <g opacity=".7">
+    <path d="M121 524C140 548 137 583 129 615 125 646 121 692 105 741 130 709 137 671 141 643 146 605 147 565 134 532Z" fill="url(#tg-water)"/>
+    <g fill="none" stroke="#b1ffed" stroke-opacity=".36" stroke-linecap="round">
+      <path d="M128 560c7 13 6 22 2 35M132 606c-4 12-4 24-1 35M126 656c-2 15-7 28-12 39" stroke-width="1.6"/>
+    </g>
+    <g fill="#c6fff0" opacity=".58">
+      <circle cx="134" cy="608" r="1.8"/><circle cx="117" cy="658" r="1.4"/><circle cx="113" cy="708" r="1.2"/><circle cx="128" cy="629" r="1"/>
+    </g>
+  </g>
+
+  <g fill="#ffe4a0" filter="url(#tg-glow)">
+    <circle cx="453" cy="482" r="2.2"/>
+    <circle cx="129" cy="666" r="2.1"/>
+    <circle cx="632" cy="644" r="2"/>
+    <circle cx="385" cy="445" r="1.7"/>
+    <circle cx="503" cy="428" r="1.6"/>
+    <circle cx="384" cy="305" r="1.7"/>
+  </g>
+  <g fill="#ffe7aa" opacity=".82">
+    <circle cx="44" cy="487" r="1.5"/><circle cx="71" cy="530" r="1"/><circle cx="720" cy="456" r="1.4"/><circle cx="687" cy="521" r="1"/><circle cx="705" cy="585" r="1.3"/><circle cx="45" cy="591" r="1.1"/><circle cx="289" cy="550" r="1.2"/><circle cx="555" cy="573" r="1.1"/><circle cx="682" cy="744" r="1.3"/><circle cx="65" cy="749" r="1.2"/><circle cx="172" cy="787" r="1.1"/><circle cx="604" cy="791" r="1.1"/>
+  </g>
+  <g fill="#9ff0dd" opacity=".62">
+    <circle cx="106" cy="584" r="1.2"/><circle cx="548" cy="548" r="1.2"/><circle cx="301" cy="713" r="1.2"/><circle cx="466" cy="742" r="1.2"/><circle cx="639" cy="689" r="1.2"/><circle cx="184" cy="691" r="1.1"/><circle cx="695" cy="397" r="1.2"/>
+  </g>
+  <g opacity=".55">
+    <use href="#tg-star" transform="translate(62 414) scale(.42)"/>
+    <use href="#tg-star" transform="translate(698 476) scale(.4)"/>
+    <use href="#tg-star" transform="translate(178 741) scale(.35)"/>
+    <use href="#tg-star" transform="translate(582 772) scale(.38)"/>
+    <use href="#tg-star" transform="translate(128 114) scale(.42)"/>
+  </g>
+</svg>

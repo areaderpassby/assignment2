@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07141c">
+    <meta name="description" content="Lumenfall: The Last Greenhouse — a procedural, keyboard-and-touch web adventure by a lamplighter in a sleeping glass garden.">
+    <title>Lumenfall — The Last Greenhouse</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="styles/tokens.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/welcome.css">
+    <link rel="stylesheet" href="styles/game.css">
+    <link rel="stylesheet" href="styles/dialogs.css">
+    <link rel="stylesheet" href="styles/animations.css">
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="ambient__aurora ambient__aurora--one"></span>
+      <span class="ambient__aurora ambient__aurora--two"></span>
+      <span class="ambient__aurora ambient__aurora--three"></span>
+      <span class="ambient__stars"></span>
+      <span class="ambient__grain"></span>
+    </div>
+
+    <div id="app">
+      <section id="welcome-screen" class="screen screen--welcome" aria-labelledby="game-title">
+        <header class="welcome__nav">
+          <div class="brand">
+            <img class="brand__mark" src="assets/images/emblem.svg" alt="" width="44" height="44">
+            <span class="brand__name">LUMENFALL</span>
+          </div>
+          <p class="welcome__edition"><span>An interactive fable</span><span class="welcome__edition-dot" aria-hidden="true"></span><span>BTH012 · Web Adventure</span></p>
+        </header>
+
+        <div class="welcome__grid">
+          <div class="welcome__copy">
+            <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>A web adventure in the last greenhouse</p>
+            <h1 id="game-title" class="hero-title"><span class="hero-title__lumen">Lumen</span><span class="hero-title__fall">fall</span></h1>
+            <p class="hero-subtitle">The last greenhouse</p>
+            <p class="hero-story">When the Heartbloom dims, the glass garden begins to dream itself shut. Take up your lantern, cross its crooked paths, and gather the three lost Aurora Shards before the last light goes out.</p>
+
+            <div class="welcome__actions">
+              <button id="continue-button" class="button button--primary" type="button" hidden>
+                <span>Continue journey</span>
+                <img src="assets/ui/arrow-right.svg" alt="" width="18" height="18">
+              </button>
+              <button id="start-button" class="button button--primary" type="button">
+                <span>Enter the greenhouse</span>
+                <img src="assets/ui/arrow-right.svg" alt="" width="18" height="18">
+              </button>
+              <button class="button button--text" type="button" data-open-help>
+                <img src="assets/ui/book.svg" alt="" width="18" height="18">
+                <span>How to play</span>
+              </button>
+            </div>
+            <p id="continue-meta" class="continue-meta" hidden></p>
+
+            <ul class="welcome__features" aria-label="Game highlights">
+              <li class="feature">
+                <span class="feature__index">01</span>
+                <span class="feature__copy"><strong>A garden reborn</strong><span>A new winding path every run</span></span>
+              </li>
+              <li class="feature">
+                <span class="feature__index">02</span>
+                <span class="feature__copy"><strong>Three lost shards</strong><span>Outwit mires, briars and Gloomlings</span></span>
+              </li>
+              <li class="feature">
+                <span class="feature__index">03</span>
+                <span class="feature__copy"><strong>Light in your hands</strong><span>Keyboard, touch, or typed commands</span></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="welcome__art">
+            <span class="hero-art__halo" aria-hidden="true"></span>
+            <span class="hero-art__orbit" aria-hidden="true"></span>
+            <span class="hero-art__orbit hero-art__orbit--inner" aria-hidden="true"></span>
+            <div class="hero-art__motes" aria-hidden="true">
+              <span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span><span class="mote"></span>
+            </div>
+            <img class="hero-art__image" src="assets/images/title-garden.svg" alt="A floating glass greenhouse on a luminous island, wrapped in roots, stars and golden lanterns." draggable="false">
+            <div class="hero-art__note hero-art__note--top">
+              <span class="note__pulse" aria-hidden="true"></span>
+              <span>THE HEARTBLOOM SLEEPS</span>
+            </div>
+            <div class="hero-art__note hero-art__note--bottom">
+              <span class="note__sigil" aria-hidden="true">✦</span>
+              <span class="note__copy"><small>YOUR VOW</small><strong>Gather three shards. Wake the light.</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <footer class="welcome__footer">
+          <span>Move with WASD, arrows, or a tap.</span>
+          <span class="welcome__footer-mark">NO TWO GARDENS ALIKE</span>
+        </footer>
+      </section>
+
+      <section id="game-screen" class="screen screen--game" aria-label="Lumenfall expedition" hidden>
+        <header class="topbar">
+          <div class="brand brand--compact">
+            <img class="brand__mark" src="assets/images/emblem.svg" alt="" width="38" height="38">
+            <span class="brand__name">LUMENFALL</span>
+          </div>
+
+          <div class="topbar__status" aria-label="Expedition status">
+            <div class="status-cluster status-cluster--vitality">
+              <span class="status-cluster__label">Vitality</span>
+              <span id="vitality-pips" class="vitality-pips" aria-hidden="true"></span>
+              <span id="vitality-label" class="status-cluster__value">8 / 8</span>
+            </div>
+            <div class="status-cluster">
+              <span class="status-cluster__label">Shards</span>
+              <img src="assets/images/item-aurora-shard.svg" alt="" width="22" height="22">
+              <span id="shard-count" class="status-cluster__value">0 / 3</span>
+            </div>
+            <div class="status-cluster status-cluster--turns">
+              <span class="status-cluster__label">Turns</span>
+              <span id="turn-count" class="status-cluster__value">0</span>
+            </div>
+          </div>
+
+          <div class="topbar__actions">
+            <span class="save-indicator" title="Progress is saved in this browser.">
+              <span class="save-indicator__dot" aria-hidden="true"></span>
+              <span id="save-indicator" class="save-indicator__text">Autosave ready</span>
+            </span>
+            <button class="icon-button" type="button" data-open-help aria-label="Open the guide">
+              <img src="assets/ui/help.svg" alt="" width="18" height="18">
+              <span>Guide</span>
+            </button>
+            <button id="fullscreen-button" class="icon-button" type="button" aria-label="Toggle fullscreen">
+              <img src="assets/ui/fullscreen.svg" alt="" width="18" height="18">
+              <span id="fullscreen-label">Fullscreen</span>
+            </button>
+            <button id="new-game-button" class="icon-button icon-button--quiet" type="button" aria-label="Begin a new garden">
+              <img src="assets/ui/refresh.svg" alt="" width="18" height="18">
+              <span>New</span>
+            </button>
+          </div>
+        </header>
+
+        <main class="game-shell">
+          <div class="game-heading">
+            <div class="game-heading__place">
+              <p class="eyebrow eyebrow--tight"><span>FIELD NOTES</span><span class="eyebrow__dot" aria-hidden="true">◆</span><span id="seed-label">GARDEN 00000000</span></p>
+              <h1 id="location-name">The Lamplit Gate</h1>
+            </div>
+            <p id="location-description" class="location-description">An iron lantern hangs beside a door of green glass.</p>
+          </div>
+
+          <div class="game-layout">
+            <section class="map-panel" aria-labelledby="map-panel-title">
+              <header class="panel-heading">
+                <div>
+                  <p class="panel-kicker">THE GLASS GARDEN</p>
+                  <h2 id="map-panel-title">Chart the unknown</h2>
+                </div>
+                <ul class="map-legend" aria-label="Map legend">
+                  <li><img src="assets/images/player.svg" alt="" width="22" height="22"><span>You</span></li>
+                  <li><img src="assets/images/item-aurora-shard.svg" alt="" width="22" height="22"><span>Shard</span></li>
+                  <li><img src="assets/images/hazard-gloomling.svg" alt="" width="22" height="22"><span>Danger</span></li>
+                </ul>
+              </header>
+
+              <div class="map-stage">
+                <div class="map-frame">
+                  <div id="world-map" class="world-map" role="grid" aria-label="Greenhouse map. Move with WASD or the arrow keys."></div>
+                  <span class="map-frame__corner map-frame__corner--tl" aria-hidden="true"></span>
+                  <span class="map-frame__corner map-frame__corner--tr" aria-hidden="true"></span>
+                  <span class="map-frame__corner map-frame__corner--bl" aria-hidden="true"></span>
+                  <span class="map-frame__corner map-frame__corner--br" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <div class="control-dock">
+                <div class="dpad" role="group" aria-label="Movement controls">
+                  <span class="dpad__spacer" aria-hidden="true"></span>
+                  <button class="dpad__button" type="button" data-command="move north" aria-label="Move north">
+                    <img class="dpad__arrow dpad__arrow--north" src="assets/ui/arrow.svg" alt="" width="22" height="22">
+                  </button>
+                  <span class="dpad__spacer" aria-hidden="true"></span>
+                  <button class="dpad__button" type="button" data-command="move west" aria-label="Move west">
+                    <img class="dpad__arrow dpad__arrow--west" src="assets/ui/arrow.svg" alt="" width="22" height="22">
+                  </button>
+                  <span class="dpad__hub" aria-hidden="true"><span></span></span>
+                  <button class="dpad__button" type="button" data-command="move east" aria-label="Move east">
+                    <img class="dpad__arrow dpad__arrow--east" src="assets/ui/arrow.svg" alt="" width="22" height="22">
+                  </button>
+                  <span class="dpad__spacer" aria-hidden="true"></span>
+                  <button class="dpad__button" type="button" data-command="move south" aria-label="Move south">
+                    <img class="dpad__arrow dpad__arrow--south" src="assets/ui/arrow.svg" alt="" width="22" height="22">
+                  </button>
+                  <span class="dpad__spacer" aria-hidden="true"></span>
+                </div>
+
+                <div class="command-center">
+                  <button id="interact-button" class="action-button" type="button">
+                    <span class="action-button__key" aria-hidden="true">E</span>
+                    <span class="action-button__copy"><small>INTERACT</small><strong id="interact-label">Observe surroundings</strong></span>
+                    <img class="action-button__spark" src="assets/ui/spark.svg" alt="" width="24" height="24">
+                  </button>
+
+                  <form id="command-form" class="command-form" novalidate>
+                    <span class="command-form__prompt" aria-hidden="true">&gt;_</span>
+                    <label class="visually-hidden" for="command-input">Type a command</label>
+                    <input id="command-input" name="command" type="text" placeholder="or type: move north" autocomplete="off" autocapitalize="off" spellcheck="false">
+                    <button class="command-form__submit" type="submit" aria-label="Send command">
+                      <img src="assets/ui/return.svg" alt="" width="18" height="18">
+                    </button>
+                  </form>
+
+                  <p class="keyboard-hint"><span><kbd>WASD</kbd> / <kbd>↑ ↓ ← →</kbd> move</span><span><kbd>E</kbd> interact</span><span><kbd>Esc</kbd> close dialogs</span></p>
+                </div>
+              </div>
+            </section>
+
+            <aside class="sidebar" aria-label="Expedition details">
+              <section class="sidebar-card quest-card" aria-labelledby="quest-title">
+                <header class="card-heading">
+                  <div>
+                    <p class="panel-kicker">YOUR VOW</p>
+                    <h2 id="quest-title">Wake the Heartbloom</h2>
+                  </div>
+                  <img class="card-heading__sigil" src="assets/images/heartbloom-dormant.svg" alt="" width="50" height="50">
+                </header>
+                <div id="quest-body" class="quest-body"></div>
+              </section>
+
+              <section class="sidebar-card inventory-card" aria-labelledby="inventory-title">
+                <header class="card-heading">
+                  <div>
+                    <p class="panel-kicker">SATCHEL</p>
+                    <h2 id="inventory-title">What you carry</h2>
+                  </div>
+                  <span id="inventory-count" class="count-badge" aria-label="Items carried">3</span>
+                </header>
+                <div id="inventory-list" class="inventory-list"></div>
+              </section>
+
+              <section class="sidebar-card journal-card" aria-labelledby="journal-title">
+                <header class="card-heading">
+                  <div>
+                    <p class="panel-kicker">A WANDERER'S LOG</p>
+                    <h2 id="journal-title">Field journal</h2>
+                  </div>
+                  <span class="journal-glyph" aria-hidden="true">✦</span>
+                </header>
+                <div id="journal-list" class="journal-list" role="log"></div>
+              </section>
+            </aside>
+          </div>
+        </main>
+
+        <div id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+      </section>
+    </div>
+
+    <dialog id="help-dialog" class="modal modal--guide" aria-labelledby="help-title">
+      <div class="modal__inner">
+        <button class="modal__close" type="button" data-close-help aria-label="Close the guide">×</button>
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>THE LAMPLIGHTER'S GUIDE</p>
+        <h2 id="help-title" class="modal__title">How to wake a sleeping garden</h2>
+        <p class="modal__lead">The Heartbloom has gone dark. Recover three Aurora Shards, carry them to the far edge of the glass garden, and offer them to its silver heart.</p>
+
+        <div class="guide-grid">
+          <article class="guide-card">
+            <span class="guide-card__number">01</span>
+            <h3>Wander</h3>
+            <p>Move with <kbd>WASD</kbd> or the arrow keys. On a touch screen, tap the compass pad. Each step clears a little more of the mist around you.</p>
+          </article>
+          <article class="guide-card">
+            <span class="guide-card__number">02</span>
+            <h3>Gather</h3>
+            <p>Stand on a glowing object and press <kbd>E</kbd> or <strong>Interact</strong>. Shards, tonics and tools all go into your satchel.</p>
+          </article>
+          <article class="guide-card">
+            <span class="guide-card__number">03</span>
+            <h3>Wake</h3>
+            <p>With <strong>3/3 shards</strong>, step onto the Heartbloom at the far edge of the garden and press <kbd>E</kbd>. The map is a maze: every path eventually joins another.</p>
+          </article>
+        </div>
+
+        <div class="guide-fields">
+          <div class="guide-field">
+            <img src="assets/images/hazard-thornveil.svg" alt="" width="50" height="50">
+            <p><strong>Thornveil</strong><span>Blocks a tile. Stand next to it, then use the Moon Sickle. It clears every adjacent briar at once.</span></p>
+          </div>
+          <div class="guide-field">
+            <img src="assets/images/hazard-mirepool.svg" alt="" width="50" height="50">
+            <p><strong>Mirepool</strong><span>Passable, but every step into one costs 1 vitality. Sometimes the longer path is the wiser one.</span></p>
+          </div>
+          <div class="guide-field">
+            <img src="assets/images/hazard-gloomling.svg" alt="" width="50" height="50">
+            <p><strong>Gloomling</strong><span>Move into it to strike. Two lantern hits defeat it; its one counterattack costs 1 vitality.</span></p>
+          </div>
+          <div class="guide-field">
+            <img src="assets/images/item-sunpetal-tonic.svg" alt="" width="50" height="50">
+            <p><strong>Sunpetal Tonic</strong><span>Drink one to restore 3 vitality. You begin with one and can find two more in the garden.</span></p>
+          </div>
+          <div class="guide-field">
+            <img src="assets/images/item-cracked-prism.svg" alt="" width="50" height="50">
+            <p><strong>Cracked Prism</strong><span>Find Dawn Thread, then choose <strong>Attune</strong> on the prism. The Starlight Lens that results reveals the whole map and banishes every Gloomling.</span></p>
+          </div>
+          <div class="guide-field">
+            <img src="assets/images/item-moon-sickle.svg" alt="" width="50" height="50">
+            <p><strong>Commands</strong><span>Prefer typing? Try <code>move north</code>, <code>interact</code>, <code>use tonic</code>, <code>attune prism</code> or <code>help</code> beneath the map.</span></p>
+          </div>
+        </div>
+
+        <article class="guide-example">
+          <div>
+            <p class="panel-kicker">A SMALL EXAMPLE</p>
+            <h3>The lantern and the briar</h3>
+            <p>Suppose Thornveil bars the tile to your north. Pressing north will only stop you. Stand beside it, open your satchel, and choose <strong>Cut briar</strong> on the Moon Sickle. The briar falls; now the tile is yours to enter.</p>
+          </div>
+          <div class="guide-example__steps" aria-label="Example steps">
+            <span><kbd>E</kbd> collect</span>
+            <span><kbd>W A S D</kbd> walk</span>
+            <span><kbd>E</kbd> interact</span>
+          </div>
+        </article>
+
+        <button class="button button--primary modal__done" type="button" data-close-help>Ready to explore</button>
+      </div>
+    </dialog>
+
+    <dialog id="confirm-dialog" class="modal modal--small" aria-labelledby="confirm-title">
+      <div class="modal__inner">
+        <span class="modal__seal" aria-hidden="true">✦</span>
+        <p class="eyebrow">A FORK IN THE PATH</p>
+        <h2 id="confirm-title" class="modal__title">Begin a new garden?</h2>
+        <p class="modal__lead">A fresh maze will grow from a new seed. Your current expedition in this browser will be replaced.</p>
+        <div class="modal__actions">
+          <button class="button button--quiet" type="button" data-cancel-new>Keep exploring</button>
+          <button id="confirm-new-button" class="button button--primary" type="button">Plant a new garden</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="result-dialog" class="result-dialog" aria-labelledby="result-title">
+      <div id="result-content"></div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <noscript>
+      <p class="noscript">Lumenfall needs JavaScript to grow its garden. Please enable JavaScript and reload this page.</p>
+    </noscript>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

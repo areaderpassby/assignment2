@@ -1,0 +1,34 @@
+{
+  "name": "bth012-a2",
+  "version": "1.0.0",
+  "description": "Lumenfall - a procedural, graphical web adventure game for BTH012 Assignment 2",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "watch": "vitest",
+    "test": "vitest run",
+    "test:seeds": "node scripts/check-solvability.js",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "keywords": [
+    "bth012_a2",
+    "web-adventure-game",
+    "vanilla-javascript",
+    "dom",
+    "procedural-generation"
+  ],
+  "author": "Lumenfall project",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/eslint-plugin": "^1.6.28",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="t-bg" cx="30%" cy="20%" r="98%">
+      <stop stop-color="#15373d"/>
+      <stop offset=".52" stop-color="#0b242d"/>
+      <stop offset="1" stop-color="#06151f"/>
+    </radialGradient>
+    <radialGradient id="t-berry" cx="40%" cy="35%" r="65%">
+      <stop stop-color="#f4dbff"/>
+      <stop offset=".4" stop-color="#b59be9"/>
+      <stop offset="1" stop-color="#56438f"/>
+    </radialGradient>
+    <g id="t-thorn">
+      <path d="M0 0 9-4 2 4Z" fill="#9cabbd" opacity=".42"/>
+    </g>
+  </defs>
+  <rect width="160" height="160" fill="url(#t-bg)"/>
+  <g fill="#06141d" opacity=".75">
+    <path d="M0 0h41c-12 20-24 36-41 50Z"/><path d="M160 0v52c-14-14-26-31-35-52Z"/>
+    <path d="M0 160v-45c20 13 36 28 49 45Z"/><path d="M160 160h-47c15-19 30-32 47-39Z"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#041019" stroke-width="10" opacity=".7">
+      <path d="M8 149C31 117 39 92 31 65 23 37 45 24 62 12M98 158c-9-31 6-51 27-68 18-15 16-35 9-55M30 117c25-12 48-9 69 4 14 9 26 10 40 5M66 71c-4-19 1-33 16-45M108 95c-11-18-9-37 3-53"/>
+    </g>
+    <g stroke="#1c4648" stroke-width="6.2">
+      <path d="M8 149C31 117 39 92 31 65 23 37 45 24 62 12M98 158c-9-31 6-51 27-68 18-15 16-35 9-55M30 117c25-12 48-9 69 4 14 9 26 10 40 5M66 71c-4-19 1-33 16-45M108 95c-11-18-9-37 3-53"/>
+    </g>
+    <g stroke="#337064" stroke-width="2.3" opacity=".7">
+      <path d="M11 144C32 115 38 91 31 66 25 40 44 26 60 15M98 154c-7-29 6-48 28-67 16-14 15-33 9-51M45 114c18-7 37-5 52 5 17 11 31 12 43 7M68 64c-2-13 4-25 13-35M111 88c-9-14-9-28-1-42"/>
+    </g>
+    <g stroke="#7aa6a2" stroke-width=".9" opacity=".33">
+      <path d="M15 148c10-17 17-34 18-50M50 124c18-7 33-4 48 3M112 150c-3-17 4-30 14-42M75 62c0-11 6-19 13-25"/>
+    </g>
+  </g>
+  <g fill="#0f2e34">
+    <path d="M25 78c15-19 28-26 46-28-7 17-20 28-46 28Z"/>
+    <path d="M87 111c18-7 37-4 54 5-17 15-36 15-54-5Z"/>
+    <path d="M102 34c10 0 22 6 31 18-16 1-26-4-31-18Z"/>
+    <path d="M35 127c8-18 24-28 41-27-7 19-21 27-41 27Z" fill="#1a4846" opacity=".8"/>
+  </g>
+  <g fill="none" stroke="#4d8d77" stroke-opacity=".28" stroke-width="1.1" stroke-linecap="round">
+    <path d="M35 76c11-10 21-17 32-22M101 113c13-3 24-2 34 2M114 37c6 2 12 7 15 12M45 123c8-11 17-17 26-20"/>
+  </g>
+  <use href="#t-thorn" transform="translate(54 89) rotate(28)"/>
+  <use href="#t-thorn" transform="translate(80 43) rotate(-50)"/>
+  <use href="#t-thorn" transform="translate(124 86) rotate(140)"/>
+  <use href="#t-thorn" transform="translate(42 135) rotate(-80)"/>
+  <use href="#t-thorn" transform="translate(21 52) rotate(110)"/>
+  <use href="#t-thorn" transform="translate(104 126) rotate(78)"/>
+  <g>
+    <circle cx="64" cy="106" r="6" fill="url(#t-berry)" opacity=".9"/>
+    <circle cx="75" cy="101" r="3.7" fill="url(#t-berry)" opacity=".75"/>
+    <circle cx="122" cy="62" r="5.2" fill="url(#t-berry)" opacity=".82"/>
+    <circle cx="129" cy="67" r="2.9" fill="url(#t-berry)" opacity=".67"/>
+    <circle cx="34" cy="39" r="4.2" fill="url(#t-berry)" opacity=".7"/>
+  </g>
+  <g fill="#baa5f1" opacity=".28">
+    <circle cx="57" cy="114" r="1.1"/><circle cx="93" cy="26" r="1"/><circle cx="138" cy="119" r="1.2"/><circle cx="17" cy="122" r=".9"/><circle cx="107" cy="137" r=".8"/>
+  </g>
+</svg>

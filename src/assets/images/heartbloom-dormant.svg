@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <radialGradient id="hd-halo" cx="50%" cy="48%" r="52%">
+      <stop stop-color="#6f9ed0" stop-opacity=".4"/>
+      <stop offset=".46" stop-color="#4d77ad" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#3f6199" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hd-side" x1="28" y1="80" x2="95" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7f95b7"/>
+      <stop offset=".45" stop-color="#43597e"/>
+      <stop offset="1" stop-color="#22324f"/>
+    </linearGradient>
+    <linearGradient id="hd-upper" x1="63" y1="36" x2="96" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aebfd8"/>
+      <stop offset=".37" stop-color="#667f9f"/>
+      <stop offset="1" stop-color="#344762"/>
+    </linearGradient>
+    <linearGradient id="hd-center" x1="83" y1="28" x2="104" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d5e0ef"/>
+      <stop offset=".34" stop-color="#8fa7c2"/>
+      <stop offset=".75" stop-color="#536c91"/>
+      <stop offset="1" stop-color="#2d3e5b"/>
+    </linearGradient>
+    <radialGradient id="hd-heart" cx="36%" cy="30%" r="76%">
+      <stop stop-color="#f1f5ff"/>
+      <stop offset=".26" stop-color="#b5c8e3"/>
+      <stop offset=".66" stop-color="#6b84ac"/>
+      <stop offset="1" stop-color="#293c5b"/>
+    </radialGradient>
+    <linearGradient id="hd-leaf" x1="30" y1="135" x2="92" y2="158" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3c8d7b"/>
+      <stop offset=".55" stop-color="#1c5e59"/>
+      <stop offset="1" stop-color="#0d3840"/>
+    </linearGradient>
+    <filter id="hd-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="96" cy="94" r="88" fill="url(#hd-halo)"/>
+  <g fill="none" stroke="#b8d2f0" stroke-opacity=".14" stroke-width="1.1">
+    <circle cx="96" cy="92" r="67" stroke-dasharray="1 8 23 13"/>
+    <circle cx="96" cy="92" r="56" stroke-dasharray="13 12 2 16"/>
+    <path d="M96 10v14M96 166v15M12 92h15M166 92h14"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M96 164C93 151 98 137 96 117M96 165c-12 2-20 9-26 17M96 165c12 3 20 10 26 17M96 166c-2 7-1 13 2 18" stroke="#3d776f" stroke-width="3.2" opacity=".88"/>
+    <path d="M96 166c-5 5-8 10-10 15M96 165c5 6 8 11 10 16" stroke="#6caba0" stroke-opacity=".38" stroke-width="1.3"/>
+  </g>
+  <g stroke="#8fd5ba" stroke-opacity=".26" stroke-width="1.1" stroke-linejoin="round">
+    <path d="M93 145C76 128 48 127 29 142 49 155 76 157 93 147Z" fill="url(#hd-leaf)"/>
+    <path d="M99 145c17-17 45-18 64-3-20 13-47 15-64 5Z" fill="url(#hd-leaf)"/>
+  </g>
+  <g fill="none" stroke="#a4ddc2" stroke-opacity=".28" stroke-width="1.2" stroke-linecap="round">
+    <path d="M89 148c-16-11-35-15-52-10M86 149c16-11 35-14 53-9M84 139l5 9M108 137l-5 10"/>
+  </g>
+  <g stroke="#d0ddf0" stroke-opacity=".34" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M95 109C72 119 42 108 24 82 50 78 79 88 95 104Z" fill="url(#hd-side)"/>
+    <path d="M97 109c23 10 53-1 71-27-26-4-55 6-71 22Z" fill="url(#hd-side)"/>
+    <path d="M94 108C70 92 56 63 63 33 84 50 96 78 97 102Z" fill="url(#hd-upper)"/>
+    <path d="M98 108c24-16 38-45 31-75-21 17-33 45-34 69Z" fill="url(#hd-upper)"/>
+    <path d="M96 119C72 100 70 58 96 23c26 35 24 77 0 96Z" fill="url(#hd-center)"/>
+  </g>
+  <g fill="none" stroke="#e0eafb" stroke-opacity=".32" stroke-width="1.2" stroke-linecap="round">
+    <path d="M96 111C87 88 87 57 96 35M96 109C79 100 59 91 38 86M96 109c17-9 37-18 58-23M92 102C78 87 70 67 70 49M100 102c14-15 22-35 22-53"/>
+  </g>
+  <path d="M95 111c-19 8-42 2-58-18 20 2 40 8 58 18ZM97 111c19 8 42 2 58-18-20 2-40 8-58 18Z" fill="#283951" opacity=".47"/>
+  <circle cx="96" cy="103" r="29" fill="#77a4d8" opacity=".1" filter="url(#hd-glow)"/>
+  <circle cx="96" cy="103" r="21" fill="url(#hd-heart)" stroke="#d4e2fa" stroke-opacity=".7" stroke-width="1.6"/>
+  <circle cx="96" cy="103" r="16.8" fill="none" stroke="#dfe9ff" stroke-opacity=".23" stroke-width="1" stroke-dasharray="2 4"/>
+  <ellipse cx="89" cy="95" rx="7.5" ry="4.5" fill="#fff" opacity=".25" transform="rotate(-32 89 95)"/>
+  <g fill="#0b1628" stroke="#a9bfdf" stroke-opacity=".62" stroke-width="1.2">
+    <circle cx="96" cy="93.5" r="3.5"/>
+    <circle cx="86.5" cy="108" r="3.5"/>
+    <circle cx="105.5" cy="108" r="3.5"/>
+  </g>
+  <g fill="#b4c7e4" opacity=".55">
+    <circle cx="97" cy="92.5" r="1"/><circle cx="87.5" cy="107" r=".9"/><circle cx="106.5" cy="107" r=".9"/>
+  </g>
+  <g fill="#d7e8ff">
+    <path d="M40 35c.4 4.4 2.3 6.3 6.7 6.8-4.4.5-6.3 2.4-6.7 6.8-.5-4.4-2.4-6.3-6.8-6.8 4.4-.5 6.3-2.4 6.8-6.8ZM153 53c.3 3.5 1.9 5.1 5.4 5.5-3.5.4-5.1 2-5.4 5.5-.4-3.5-2-5.1-5.5-5.5 3.5-.4 5.1-2 5.5-5.5Z"/>
+  </g>
+  <g fill="#bcd9ef" opacity=".55">
+    <circle cx="30" cy="60" r="1.3"/><circle cx="164" cy="98" r="1.2"/><circle cx="52" cy="166" r="1"/><circle cx="143" cy="158" r="1.1"/><circle cx="155" cy="22" r="1"/>
+  </g>
+</svg>

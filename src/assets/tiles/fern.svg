@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="f-bg" cx="72%" cy="24%" r="95%">
+      <stop stop-color="#2a725b"/>
+      <stop offset=".48" stop-color="#154a43"/>
+      <stop offset="1" stop-color="#08282e"/>
+    </radialGradient>
+    <linearGradient id="f-leaf-a" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8fdfa7"/>
+      <stop offset=".5" stop-color="#3fa27e"/>
+      <stop offset="1" stop-color="#1c665a"/>
+    </linearGradient>
+    <linearGradient id="f-leaf-b" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#297e68"/>
+      <stop offset=".5" stop-color="#5cc39a"/>
+      <stop offset="1" stop-color="#b3ecad"/>
+    </linearGradient>
+    <path id="f-frond-leaf" d="M0 0C11-13 32-13 46 0 32 10 12 11 0 0Z"/>
+    <radialGradient id="f-glow" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#ecffe0"/>
+      <stop offset=".32" stop-color="#a7efc4" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#60c695" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#f-bg)"/>
+  <path d="M0 0H80C49 34 25 67 0 117Z" fill="#071e28" opacity=".44"/>
+  <path d="M160 160H88C111 126 134 95 160 63Z" fill="#071e28" opacity=".38"/>
+  <ellipse cx="104" cy="92" rx="42" ry="28" fill="#0a2c31" opacity=".34" transform="rotate(-21 104 92)"/>
+  <g opacity=".92">
+    <path d="M10 152C38 126 75 94 123 42" fill="none" stroke="#80cca7" stroke-width="2.5" stroke-linecap="round" opacity=".72"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(29 130) rotate(-10) scale(.55)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(34 125) rotate(-126) scale(.52)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(51 108) rotate(-9) scale(.59)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(56 103) rotate(-129) scale(.55)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(74 84) rotate(-14) scale(.58)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(78 80) rotate(-135) scale(.53)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(95 64) rotate(-18) scale(.48)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(98 61) rotate(-142) scale(.43)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(110 49) rotate(-26) scale(.36)"/>
+  </g>
+  <g opacity=".92">
+    <path d="M151 146C128 126 112 101 113 62 113 44 117 32 123 20" fill="none" stroke="#6bc29c" stroke-width="2.2" stroke-linecap="round" opacity=".66"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(137 118) rotate(167) scale(.48)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(127 102) rotate(-75) scale(.47)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(121 82) rotate(154) scale(.46)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(116 65) rotate(-97) scale(.41)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(117 48) rotate(142) scale(.36)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(120 35) rotate(-112) scale(.29)"/>
+  </g>
+  <g opacity=".8">
+    <path d="M7 28C26 42 49 46 68 31" fill="none" stroke="#3d8f76" stroke-width="2" stroke-linecap="round"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(20 36) rotate(27) scale(.34)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-a)" transform="translate(38 42) rotate(-38) scale(.36)"/>
+    <use href="#f-frond-leaf" fill="url(#f-leaf-b)" transform="translate(56 37) rotate(40) scale(.29)"/>
+  </g>
+  <g>
+    <circle cx="94" cy="113" r="10" fill="url(#f-glow)"/>
+    <circle cx="94" cy="113" r="2" fill="#eeffd8"/>
+    <circle cx="43" cy="69" r="8" fill="url(#f-glow)"/>
+    <circle cx="43" cy="69" r="1.7" fill="#eeffd8"/>
+    <circle cx="133" cy="138" r="6" fill="url(#f-glow)"/>
+    <circle cx="133" cy="138" r="1.4" fill="#eeffd8"/>
+    <circle cx="76" cy="32" r="5" fill="url(#f-glow)"/>
+    <circle cx="76" cy="32" r="1.2" fill="#eeffd8"/>
+  </g>
+  <g fill="#d8ffd2" opacity=".36">
+    <circle cx="17" cy="103" r="1.1"/><circle cx="57" cy="136" r="1"/><circle cx="142" cy="78" r="1"/><circle cx="103" cy="16" r=".9"/><circle cx="73" cy="120" r=".8"/><circle cx="143" cy="29" r=".9"/>
+  </g>
+</svg>
